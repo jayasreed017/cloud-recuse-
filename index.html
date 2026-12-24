@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cloud Rescue · G0474</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div class="stat">Level<b id="hLevel">1</b></div>
+    <div class="stat">Score<b id="hScore">0</b></div>
+    <div class="stat">Time<b id="hTime">0</b></div>
+    <div class="stat">Rescued<b id="hSaved">0/0</b></div>
+    <nav>
+      <button data-a="pause">Pause</button>
+      <button data-a="restart">Restart</button>
+      <button data-a="mute" class="mute">Sound on</button>
+    </nav>
+    <div id="bar"><i id="hBar"></i></div>
+  </header>
+  <section id="stage"><canvas id="game" aria-label="Cloud server map"></canvas></section>
+  <footer><strong id="hStatus"></strong><span id="hHint"></span></footer>
+  <div id="overlay"><div id="panel"></div></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
